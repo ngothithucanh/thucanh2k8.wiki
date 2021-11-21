@@ -1,0 +1,1 @@
+Tớ có điều này muốn hỏi cậu. Cậu phải trả lời thật nhá
